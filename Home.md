@@ -2,6 +2,7 @@
 
 - [[General]]
 - [Ideas](https://docs.google.com/spreadsheets/d/1efZGdGZZlYkH2vbkyjJzKr0M0npvzyxk4YukyesW8-c/edit#gid=0)
+- [Product Specification](https://quip.com/SYHqAAQbC6EH)
 
 ### Others
 
