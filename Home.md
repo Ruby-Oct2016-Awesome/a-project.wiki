@@ -1,4 +1,4 @@
-Welcome to the a-project wiki!
+### Welcome to the a-project wiki!
 
 - [[General]]
 
