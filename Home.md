@@ -7,3 +7,4 @@
 
 - [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)
 - [Try Github](https://try.github.io/levels/1/challenges/1)
+- [Project Brainstorming for CoderSchool Ruby 4 (Saigon) - 10/2016](https://docs.google.com/spreadsheets/d/14VDm4AefGMtom18B28JfpeHkcjOJQjwicHIoUMInhsA/edit#gid=86217610)
