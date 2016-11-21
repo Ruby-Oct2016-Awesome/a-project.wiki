@@ -7,6 +7,12 @@
 - [AirTicket Watcher Survey](https://goo.gl/forms/7erpTjHvbE3GCW6H2) - [Results](https://quip.com/L9CMA2jCB3Jm)
 - [Wireframe](https://projects.invisionapp.com/share/3U98Z907Y#/screens/203487370_Onboarding)
 
+### Milestone: Implementation
+- BEHIDE SCHEDULE
+
+### Milestone: Iterating
+- BEHIDE SCHEDULE
+
 ### Git, Github, Collaborating on Project
 - [Collaborating on Projects with Git](http://guides.codepath.com/android/Collaborating-on-Projects-with-Git)
 - [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)
