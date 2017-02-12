@@ -16,7 +16,7 @@
 - Done
 
 ### Milestone: Wrap up
-- Done
+- [video](https://www.youtube.com/watch?v=pfOolUvDZes)
 
 # Git, Github, Collaborating on Project
 - [Collaborating on Projects with Git](http://guides.codepath.com/android/Collaborating-on-Projects-with-Git)
