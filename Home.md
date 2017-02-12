@@ -5,7 +5,7 @@
 ### Milestone: Project Planning
 - [Ideas](https://docs.google.com/spreadsheets/d/1efZGdGZZlYkH2vbkyjJzKr0M0npvzyxk4YukyesW8-c/edit#gid=0)
 - [Product Specification](https://quip.com/dZleAu1rjYBA)
-- [AirBike Survey](https://goo.gl/forms/7erpTjHvbE3GCW6H2) - [Results](https://quip.com/L9CMA2jCB3Jm)
+- [AirBike Survey](https://goo.gl/forms/7erpTjHvbE3GCW6H2) - Results: [pretty](https://quip.com/XhEOA02gBGvf) or [data](https://quip.com/L9CMA2jCB3Jm) only
 - [Wireframe](https://projects.invisionapp.com/share/3U98Z907Y#/screens/203487370_Onboarding)
 - [Flow](http://n33qi4.axshare.com/diagram.html)
 
