@@ -13,10 +13,10 @@
 - Walkthrough: http://i.imgur.com/e8UlsQ9.gif
 
 ### Milestone: Iterating
-- BEHIDE SCHEDULE
+- Done
 
 ### Milestone: Wrap up
-- IN PROGRESS
+- Done
 
 # Git, Github, Collaborating on Project
 - [Collaborating on Projects with Git](http://guides.codepath.com/android/Collaborating-on-Projects-with-Git)
