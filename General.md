@@ -1,12 +1,7 @@
 # Ruby - Group Project
 
 ### Pick Project Idea
-- Initial idea: SlackBot
-	- Support every project team.
-	- Help new member easier to adapt to new team
-	- Help old member to recall old stuffs
-	- kind of assistant for project team.
-- Final idea: AirBike
+[AirBike](https://quip.com/dZleAu1rjYBA)
  - Bicycle sharing system
  - Personal progress tracking
  - Earn reward from sponsors
